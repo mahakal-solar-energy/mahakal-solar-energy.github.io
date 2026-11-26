@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="100%" height="100%">
+  <defs>
+    <!-- Background Circle Radial Glow -->
+    <radialGradient id="mhkBgGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#0B1528" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Sun & Divine Gold Gradient -->
+    <linearGradient id="mhkSunGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="25%" stop-color="#FDE047"/>
+      <stop offset="65%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <!-- Radiant Sun Rays Gradient -->
+    <linearGradient id="mhkRays" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Trishul Metallic Gold Gradient -->
+    <linearGradient id="mhkTrishul" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#FDE047"/>
+      <stop offset="70%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <!-- Solar Panel Photovoltaic Gradient -->
+    <linearGradient id="mhkSolarCells" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#0284C7"/>
+      <stop offset="75%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#075985"/>
+    </linearGradient>
+
+    <!-- Gold Border Ring Gradient -->
+    <linearGradient id="mhkRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="30%" stop-color="#F59E0B"/>
+      <stop offset="70%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+
+    <!-- Filter for Sacred Glow -->
+    <filter id="mhkGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Outer Tech-Spiritual Sacred Ring -->
+  <circle cx="120" cy="120" r="114" fill="url(#mhkBgGlow)" stroke="url(#mhkRingGrad)" stroke-width="3.5"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="rgba(245, 158, 11, 0.25)" stroke-width="1.5" stroke-dasharray="4, 3"/>
+
+  <!-- 2. TOP: THE RADIANT SUN (सूर्य देव) -->
+  <g id="sunSection">
+    <!-- Outer Sun Flares / Rays -->
+    <g stroke="url(#mhkSunGold)" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+      <!-- 12 Cardinal Rays radiating from Sun Center (120, 52) -->
+      <line x1="120" y1="20" x2="120" y2="28"/>
+      <line x1="120" y1="76" x2="120" y2="82"/>
+      <line x1="92" y1="52" x2="84" y2="52"/>
+      <line x1="148" y1="52" x2="156" y2="52"/>
+      <line x1="100" y1="32" x2="94" y2="26"/>
+      <line x1="140" y1="32" x2="146" y2="26"/>
+      <line x1="100" y1="72" x2="94" y2="78"/>
+      <line x1="140" y1="72" x2="146" y2="78"/>
+      <line x1="108" y1="24" x2="105" y2="18"/>
+      <line x1="132" y1="24" x2="135" y2="18"/>
+      <line x1="108" y1="80" x2="105" y2="86"/>
+      <line x1="132" y1="80" x2="135" y2="86"/>
+    </g>
+
+    <!-- Glowing Sun Halo -->
+    <circle cx="120" cy="52" r="22" fill="#F59E0B" opacity="0.2" filter="url(#mhkGlow)"/>
+    <!-- Core Sun Disc -->
+    <circle cx="120" cy="52" r="17" fill="url(#mhkSunGold)" filter="url(#mhkGlow)"/>
+    <circle cx="120" cy="52" r="13" fill="#FFFBEB" opacity="0.75"/>
+  </g>
+
+  <!-- 3. CENTER: SHIVJI SACRED ICONOGRAPHY (महाकाल त्रिशूल, डमरू, अर्धचंद्र, त्रिपुंड्र) -->
+  <g id="shivSection">
+    <!-- Crescent Moon (अर्धचंद्र) on the left of Trishul -->
+    <path d="M 100,40 A 13,13 0 0,0 102,62 A 16,16 0 0,1 100,40 Z" fill="#F8FAFC" opacity="0.9" filter="url(#mhkGlow)"/>
+
+    <!-- Central Trishul (Trident of Lord Shiva) -->
+    <!-- Central Spearhead -->
+    <path d="M 120,24 L 125,54 L 120,62 L 115,54 Z" fill="url(#mhkTrishul)" filter="url(#mhkGlow)"/>
+    
+    <!-- Left Curved Wing of Trishul -->
+    <path d="M 115,62 C 102,62 88,52 88,38 C 93,42 98,47 101,47 C 106,47 113,56 116,68 Z" fill="url(#mhkTrishul)"/>
+    <path d="M 88,38 L 86,34 L 92,39 Z" fill="#FFFBEB"/>
+
+    <!-- Right Curved Wing of Trishul -->
+    <path d="M 125,62 C 138,62 152,52 152,38 C 147,42 142,47 139,47 C 134,47 127,56 124,68 Z" fill="url(#mhkTrishul)"/>
+    <path d="M 152,38 L 154,34 L 148,39 Z" fill="#FFFBEB"/>
+
+    <!-- Trishul Base Arch Collar -->
+    <path d="M 104,70 Q 120,77 136,70 Q 120,73 104,70 Z" fill="#FFFBEB"/>
+
+    <!-- Sacred Tripundra (त्रिपुंड्र) & Tilak in Center -->
+    <g id="tripundra" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.95">
+      <path d="M 108,82 Q 120,85 132,82"/>
+      <path d="M 109,87 Q 120,90 131,87"/>
+      <path d="M 111,92 Q 120,95 129,92"/>
+      <!-- Third Eye / Kumkum Red Tilak -->
+      <circle cx="120" cy="87" r="2.2" fill="#DC2626" stroke="#FEF08A" stroke-width="0.8"/>
+    </g>
+
+    <!-- Damru (डमरू) tied to Trishul Shaft -->
+    <g id="damru" transform="translate(120, 107)">
+      <!-- Left Cone -->
+      <polygon points="0,0 -12,-8 -12,8" fill="url(#mhkTrishul)" stroke="#B45309" stroke-width="0.8"/>
+      <!-- Right Cone -->
+      <polygon points="0,0 12,-8 12,8" fill="url(#mhkTrishul)" stroke="#B45309" stroke-width="0.8"/>
+      <!-- Damru Center Ring -->
+      <ellipse cx="0" cy="0" rx="2.5" ry="4" fill="#DC2626"/>
+      <!-- Sacred Hanging Beads/String -->
+      <line x1="0" y1="0" x2="-6" y2="12" stroke="#FBBF24" stroke-width="1.2"/>
+      <circle cx="-6" cy="12" r="1.8" fill="#FFF"/>
+      <line x1="0" y1="0" x2="6" y2="11" stroke="#FBBF24" stroke-width="1.2"/>
+      <circle cx="6" cy="11" r="1.8" fill="#FFF"/>
+    </g>
+
+    <!-- Central Golden Shaft of Trishul extending down to solar panels -->
+    <line x1="120" y1="62" x2="120" y2="135" stroke="url(#mhkTrishul)" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="120" y1="62" x2="120" y2="135" stroke="#FFFBEB" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 4. BOTTOM: HIGH-TECH SOLAR PANEL (सोलर पैनल) -->
+  <g id="solarPanelSection">
+    <!-- Panel Outer Perspective Frame (Beveled Tech Frame) -->
+    <polygon points="48,142 192,142 216,198 24,198" fill="#0F172A" stroke="url(#mhkSunGold)" stroke-width="3"/>
+    
+    <!-- Photovoltaic Solar Cells Base -->
+    <polygon points="52,145 188,145 211,194 29,194" fill="url(#mhkSolarCells)"/>
+
+    <!-- Grid Lines: Horizontal Cell Dividers (Perspective rows) -->
+    <g stroke="#E0F2FE" stroke-width="1.4" opacity="0.85">
+      <!-- Row 1 -->
+      <line x1="47" y1="156" x2="193" y2="156"/>
+      <!-- Row 2 -->
+      <line x1="41" y1="168" x2="199" y2="168"/>
+      <!-- Row 3 -->
+      <line x1="35" y1="181" x2="205" y2="181"/>
+    </g>
+
+    <!-- Grid Lines: Vertical / Angled Cell Dividers (Perspective columns) -->
+    <g stroke="#E0F2FE" stroke-width="1.4" opacity="0.85">
+      <!-- Column 1 (Leftmost) -->
+      <line x1="75" y1="145" x2="62" y2="194"/>
+      <!-- Column 2 -->
+      <line x1="98" y1="145" x2="92" y2="194"/>
+      <!-- Column 3 (Center) -->
+      <line x1="120" y1="145" x2="120" y2="194" stroke="#FDE047" stroke-width="2"/>
+      <!-- Column 4 -->
+      <line x1="142" y1="145" x2="148" y2="194"/>
+      <!-- Column 5 (Rightmost) -->
+      <line x1="165" y1="145" x2="178" y2="194"/>
+    </g>
+
+    <!-- Photovoltaic Silicon Busbars / Micro-Wires (Fine Silver Lines) -->
+    <g stroke="#BAE6FD" stroke-width="0.6" stroke-dasharray="2, 2" opacity="0.7">
+      <line x1="50" y1="150" x2="190" y2="150"/>
+      <line x1="44" y1="162" x2="196" y2="162"/>
+      <line x1="38" y1="174" x2="202" y2="174"/>
+      <line x1="32" y1="187" x2="208" y2="187"/>
+    </g>
+
+    <!-- Solar Energy Light Reflection Shimmer (Diagonal Glass Gloss) -->
+    <polygon points="56,145 88,145 60,194 34,194" fill="#FFFFFF" opacity="0.2"/>
+    <polygon points="135,145 152,145 168,194 150,194" fill="#FFFFFF" opacity="0.15"/>
+  </g>
+
+  <!-- 5. ENERGY CONVERGENCE RAYS (सूरज और शिवजी से सोलर पैनल तक ऊर्जा का प्रवाह) -->
+  <g stroke="url(#mhkSunGold)" stroke-width="1.2" opacity="0.6" stroke-dasharray="3, 3">
+    <line x1="110" y1="74" x2="75" y2="142"/>
+    <line x1="130" y1="74" x2="165" y2="142"/>
+    <line x1="120" y1="112" x2="120" y2="142"/>
+  </g>
+
+  <!-- 6. LOWER BRAND RIBBON TEXT ARC -->
+  <path id="mhkArc" d="M 38,192 A 108,108 0 0,0 202,192" fill="none"/>
+  <text fill="#FDE047" font-size="9.5" font-family="'Plus Jakarta Sans', 'Outfit', sans-serif" font-weight="900" letter-spacing="2.2" text-anchor="middle">
+    <textPath href="#mhkArc" startOffset="50%">MAHAKAL SOLAR • महाकाल सोलर</textPath>
+  </text>
+</svg>

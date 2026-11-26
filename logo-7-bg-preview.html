@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>महाकाल सोलर एनर्जी — 7 अलग बैकग्राउंड कलर लोगो प्रीव्यू</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600;700&family=Outfit:wght@600;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: radial-gradient(circle at 50% -10%, #2b3e2e 0%, #172419 55%, #0d150f 100%);
+            color: #F1F5F9;
+            font-family: 'Hind', 'Outfit', sans-serif;
+            min-height: 100vh;
+        }
+        .card-glass {
+            background: rgba(24, 38, 28, 0.78);
+            backdrop-filter: blur(18px);
+            border: 1px solid rgba(251, 191, 36, 0.22);
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card-glass:hover {
+            transform: translateY(-4px);
+            border-color: rgba(251, 191, 36, 0.7);
+            box-shadow: 0 20px 40px -12px rgba(245, 158, 11, 0.28);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+    <div class="max-w-7xl mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-10">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest bg-amber-500/15 text-amber-300 border border-amber-500/35 px-4 py-1.5 rounded-full mb-3">
+                ✨ MAHAKAL SOLAR ENERGY • 7 BACKGROUND VARIANTS PREVIEW
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-black text-white">
+                "MAHAKAL SOLAR ENERGY" — <span class="text-amber-400">7 अलग-अलग बैकग्राउंड रंग</span>
+            </h1>
+            <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl mx-auto">
+                गोल्डन बैकग्राउंड को छोड़कर 7 प्रीमियम बैकग्राउंड कलर विकल्प (आपका मूल लोगो डिज़ाइन, त्रिपुंड, सूर्य, पेड़ और सोलर पैनल बिल्कुल समान हैं)। किसी भी इमेज पर क्लिक करके बड़ा प्रीव्यू देखें या डाउनलोड करें।
+            </p>
+        </div>
+
+        <!-- Live Spotlight Preview Box -->
+        <div id="spotlight" class="card-glass rounded-3xl p-6 sm:p-8 mb-10 grid md:grid-cols-12 gap-6 items-center">
+            <div class="md:col-span-5 flex justify-center">
+                <img id="spotImg" src="logo-bg-variants/1-navy-blue.jpg" alt="Spotlight Logo Preview" class="w-72 h-72 sm:w-80 sm:h-80 rounded-2xl object-contain border-2 border-amber-400/50 shadow-2xl">
+            </div>
+            <div class="md:col-span-7 space-y-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold" id="spotBadge">
+                    विकल्प #1 • Royal Navy Blue (#0A1931)
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-black text-white" id="spotTitle">रॉयल नेवी ब्लू बैकग्राउंड</h2>
+                <p class="text-slate-300 text-sm leading-relaxed" id="spotDesc">
+                    सोलर पैनल के नीले रंग और सुनहरे "MAHAKAL" टेक्स्ट के साथ गहरे रॉयल नेवी ब्लू का कॉर्पोरेट और प्रोफेशनल कॉम्बिनेशन। वेबसाइट हेडर, बैनर और विजिटिंग कार्ड के लिए शानदार।
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a id="spotDownload" href="logo-bg-variants/1-navy-blue.jpg" download="Mahakal-Solar-Navy-Blue.jpg" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-black px-5 py-2.5 rounded-xl text-sm transition inline-flex items-center gap-2">
+                        📥 यह वर्शन डाउनलोड करें
+                    </a>
+                    <span class="text-xs text-slate-400 self-center">Resolution: 1024 × 1024 px (HD JPG)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7 Variants Grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="grid"></div>
+    </div>
+
+    <script>
+        const variants = [
+            {
+                id: 1,
+                name: "1. रॉयल नेवी ब्लू",
+                eng: "Royal Deep Navy Blue",
+                hex: "#0A1931",
+                file: "logo-bg-variants/1-navy-blue.jpg",
+                dl: "Mahakal-Solar-1-Navy-Blue.jpg",
+                desc: "सोलर पैनल के नीले रंग और सुनहरे 'MAHAKAL' टेक्स्ट के साथ कॉर्पोरेट नेवी ब्लू लुक।"
+            },
+            {
+                id: 2,
+                name: "2. प्योर क्रिस्प व्हाइट",
+                eng: "Pure Crisp White",
+                hex: "#FFFFFF",
+                file: "logo-bg-variants/2-pure-white.jpg",
+                dl: "Mahakal-Solar-2-Pure-White.jpg",
+                desc: "लेटरहेड, इनवॉइस, विजिटिंग कार्ड और स्टिकर प्रिंटिंग के लिए साफ सफेद बैकग्राउंड (गहरे हरे अक्षरों में 'SOLAR ENERGY')।"
+            },
+            {
+                id: 3,
+                name: "3. मिडनाइट ब्लैक",
+                eng: "Midnight Obsidian Black",
+                hex: "#0D0F12",
+                file: "logo-bg-variants/3-obsidian-black.jpg",
+                dl: "Mahakal-Solar-3-Obsidian-Black.jpg",
+                desc: "लग्ज़री ब्लैक बैकग्राउंड जिस पर सुनहरा सूर्य और 'MAHAKAL' सबसे ज्यादा चमकता है।"
+            },
+            {
+                id: 4,
+                name: "4. पीकॉक टील ग्रीन",
+                eng: "Deep Peacock Teal",
+                hex: "#0B3B3C",
+                file: "logo-bg-variants/4-peacock-teal.jpg",
+                dl: "Mahakal-Solar-4-Peacock-Teal.jpg",
+                desc: "हरे और नीले का प्रीमियम टील मिश्रण — इको-फ्रेंडली और मॉडर्न एनर्जी ब्रांड पहचान।"
+            },
+            {
+                id: 5,
+                name: "5. वार्म आइवरी क्रीम",
+                eng: "Warm Ivory Cream",
+                hex: "#F8F3E8",
+                file: "logo-bg-variants/5-ivory-cream.jpg",
+                dl: "Mahakal-Solar-5-Ivory-Cream.jpg",
+                desc: "आध्यात्मिक और शांत क्रीम टोन — ब्रोशर, पैम्फलेट और प्रीमियम स्टेशनरी के लिए बेहतरीन।"
+            },
+            {
+                id: 6,
+                name: "6. रॉयल डीप मैरून",
+                eng: "Royal Deep Maroon",
+                hex: "#3B0D16",
+                file: "logo-bg-variants/6-royal-maroon.jpg",
+                dl: "Mahakal-Solar-6-Royal-Maroon.jpg",
+                desc: "पारंपरिक शुभ गहरा मैरून रंग, महाकाल के तिलक और सुनहरे टेक्स्ट के साथ शाही अंदाज़।"
+            },
+            {
+                id: 7,
+                name: "7. चारकोल स्लेट ग्रे",
+                eng: "Charcoal Slate Grey",
+                hex: "#2B3440",
+                file: "logo-bg-variants/7-slate-grey.jpg",
+                dl: "Mahakal-Solar-7-Slate-Grey.jpg",
+                desc: "मैट स्लेट ग्रे इंडस्ट्रियल थीम — फैक्ट्री, राइस मिल प्रेजेंटेशन और मॉडर्न साइनबोर्ड के लिए।"
+            }
+        ];
+
+        const grid = document.getElementById('grid');
+
+        function selectVariant(v) {
+            document.getElementById('spotImg').src = v.file;
+            document.getElementById('spotBadge').innerText = `विकल्प #${v.id} • ${v.eng} (${v.hex})`;
+            document.getElementById('spotTitle').innerText = v.name + " बैकग्राउंड";
+            document.getElementById('spotDesc').innerText = v.desc;
+            const dlBtn = document.getElementById('spotDownload');
+            dlBtn.href = v.file;
+            dlBtn.download = v.dl;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        variants.forEach(v => {
+            const card = document.createElement('div');
+            card.className = 'card-glass rounded-2xl p-4 flex flex-col justify-between cursor-pointer';
+            card.onclick = () => selectVariant(v);
+            card.innerHTML = `
+                <div>
+                    <div class="relative rounded-xl overflow-hidden border border-white/15 mb-3 bg-black/20">
+                        <img src="${v.file}" alt="${v.name}" class="w-full aspect-square object-cover">
+                        <span class="absolute top-2 left-2 bg-black/75 text-amber-300 text-[11px] font-bold px-2.5 py-0.5 rounded-full border border-amber-400/40">
+                            #${v.id}
+                        </span>
+                        <span class="absolute top-2 right-2 w-5 h-5 rounded-full border-2 border-white shadow" style="background:${v.hex}"></span>
+                    </div>
+                    <h3 class="text-base font-bold text-white">${v.name}</h3>
+                    <div class="text-xs text-amber-300/90 font-semibold mb-1">${v.eng} (${v.hex})</div>
+                    <p class="text-xs text-slate-300 leading-relaxed">${v.desc}</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between gap-2">
+                    <button type="button" class="text-xs font-bold text-amber-400 hover:text-amber-300">🔍 बड़ा देखें</button>
+                    <a href="${v.file}" download="${v.dl}" onclick="event.stopPropagation()" class="bg-amber-500/20 hover:bg-amber-500 text-amber-300 hover:text-slate-950 text-xs font-bold px-3 py-1.5 rounded-lg transition">
+                        📥 डाउनलोड
+                    </a>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+    </script>
+</body>
+</html>
