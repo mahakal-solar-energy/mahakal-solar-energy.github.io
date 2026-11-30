@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahakal-solar-energy.github.io/sitemap.xml
